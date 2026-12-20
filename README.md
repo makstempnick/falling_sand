@@ -1,4 +1,4 @@
-# Falling Sand
+# falling_sand
 Made using the `zig-sdl3` bindings, locked at 60fps.
 
 # Input
